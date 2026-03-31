@@ -1,0 +1,25 @@
+{
+  "name": "lamtanphat_2293-_9032036",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fast-9999/LamTanPhat_2293-_9032036.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Fast-9999/LamTanPhat_2293-_9032036/issues"
+  },
+  "homepage": "https://github.com/Fast-9999/LamTanPhat_2293-_9032036#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
